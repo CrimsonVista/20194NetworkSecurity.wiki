@@ -52,6 +52,7 @@ Moreover, because so many students do not have a significant engineering backgro
 | | | Exercise: [Escape Room PRFC](Exercise8EscapeRoomPrfc) |
 | 9/30 - Network Stacks and OSI Model | Slides: 04 Network Stacks | DUE: Escape Room PRFC  |
 | | Team bank accounts | READ: [Intro to Protocol Stacks](Readings#ProtocolStacks) |
+| | | PETF pick PRFC, establish update protocol |
 | | | Exercise: [Standardize Escape Room](Exercise9StandardizeEscapeRoom) |
 | | | ATTACKING LEVEL 1: Eavesdropping |
 | 10/2 - Ethernet | Slides: 05 Layer 1,2: Ethernet | DUE: Standardize Escape Room |
@@ -65,54 +66,53 @@ Moreover, because so many students do not have a significant engineering backgro
 | | | Lab 1: [Reliable Transport Handshake](Lab1Milestone1) |
 | 10/14 - TCP/IP, Firewalls, and Eavesdropping | Slides: 08 Gateways, Firewalls, and Proxies | READ: [L7 Firewalls](Readings#Advanced-Firewalls) |
 | | | Attacking Level 2: Password Cracking |
-| | | Lab 1: [Reliable Transport PRFC Handshake](Lab1PrfcHandshake) (PRFC handshake) |
-| 10/16 - Reliable Delivery Revisited | Slides 07 Layer 4: TCP | DUE: Reliable Transport PRFC Handshake |
+| | | Lab 1: [Reliable Transport PRFC Handshake](Lab1PrfcHandshake) |
+| 10/16 - Reliable Delivery Revisited | Slides 07 Layer 4: TCP | DUE: Reliable Transport PRFC Handshake and sample code |
 | | | READ: [Crypto Review 1](Readings#Symmetric-Crypto) |
-| | | PETF: Pick PRFC, establish update protocol |
-| | | Lab 1: [Reliable Transport Error-free Delivery and Shutdown](Lab1Milestone2) |
-| 10/21 - Advanced Firewalls and Network Architecture | Slides: 08 Gateways, Firewalls, and Proxies  | DUE: Reliable Layer Handshake |
-| | | Lab 1: [Reliable Transport PRFC Delivery](Lab1PrfcDelivery) (PRFC delivery) |
-| 10/23 -  | Slides: 09: Hashing and Symmetric Encryption | DUE: Reliable Transport PRFC Delivery |
 | | | PETF: Pick PRFC |
-| | | Lab 1: [Reliable Transport Error-handling Delivery and Shutdown](Lab1Milestone3) |
-| 10/28 - Cryptography 1 |  | DUE: Company Product Milestone 3 (Technical functionality 1) |
-| | In-class Quiz 5: Symmetric Encryption | READ: [Crypto Review 2](Readings#Asymmetric-Crypto)  |
-| | | Lab 0: [Team Product Milestone 4](Lab0Milestone4) (Technical functionality 2) |
-| | | Help Section: VM Access, Class Switch |
-| 10/30 - Cryptography 2 | Slides: 10: Asymmetric Encryption and Authentication | DUE: Reliable Transport Milestone 1 (handshake) |
-| | In-class Quiz 6: Asymmetric Encryption | READ: the MACSec protocol [CANCELED] |
-| | | Lab 1: [Reliable Transport Milestone 2](Lab1Milestone2) (Ideal Conditions) |
-| 11/4 - Catch Up Day | Slides: 05 Layer 1,2: Ethernet | READ: [the IPSec protocol](Readings#Ipsec) |
-| | | |
-| 11/6 - IPSec | Slides: 06 Layer 3: IP | DUE: Reliable Transport Milestone 2 |
-| | In-class Quiz 7: IPSec | READ: [Early TLS (and SSL) Design](Readings#Early-Tls) |
-| | | Lab 1: [Reliable Transport Milestone 3](Lab1Milestone3) (Error conditions) |
+| | | Lab 1: [Reliable Transport Delivery and Shutdown](Lab1Milestone2) |
+| | | Standardize Reliable Transport Handshake |
+| 10/21 - Advanced Firewalls and Network Architecture | Slides: 08 Gateways, Firewalls, and Proxies  | DUE: Reliable Transport Handshake |
+| | | Lab 1: [Reliable Transport PRFC Delivery](Lab1PrfcDelivery)  |
+| 10/23 - Reliable Delivery Revisited | Slides 07 Layer 4: TCP | DUE: Reliable Transport PRFC Delivery and sample code |
+| | | READ: [Crypto Review 1](Readings#Symmetric-Crypto) |
+| | | PETF: Pick PRFC |
+| | | Lab 1: [Reliable Transport Error-correction and Shutdown](Lab1Milestone3) |
+| | | Standardize Reliable Transport Delivery |
+| 10/28 - Cryptography 1 | Slides: 09: Hashing and Symmetric Encryption |  |
+| | | READ: [Crypto Review 2](Readings#Asymmetric-Crypto)  |
+| | | Lab 1: [Reliable Transport PRFC Error Correction](Lab1PrfcErrorCorrection)  |
+| 10/30 - Cryptography 2 | Slides: 10: Asymmetric Operations and Certificates | DUE: Reliable Transport PRFC Error Correction and sample code |
+| | | PETF: Pick PRFC |
+| | | READ: [Early TLS (and SSL) Design](Readings#Early-Tls) |
+| | | Standardize Reliable Transport Error Correction |
+| 11/4 - TLS through version 1.1 | Slides: 11 TLS and Certificates | DUE: Reliable Transport Final |
+| | | READ: [Contemporary TLS Design](Readings#Contemporary-Tls) |
+| | | Lab 2: [Secure Transport Certificates](Lab2Certificates) |
 | | | ATTACKING LEVEL 2: Session Hijacking |
-| 11/11 - TLS through version 1.1 | Slides: 11 TLS | [DELAYED to 4/13]: Company Product Milestone 4 (Technical functionality 2) |
-| | In-class Quiz 8: TLS version 1.0 | READ: [Contemporary TLS Design](Readings#Contemporary-Tls) |
-| 11/13 - TLS versions 1.2/1.3 | Slides: 11 TLS | [DELAYED to 4/13]: Reliable Transport Milestone 3 (Error conditions) |
-| | In-class Quiz 9: TLS versions 1.1 and 1.2 | READ: Intro to Certificates and Verification |
-| | | [Lab 2: Secure PRFC](Lab2Prfc) |
-| 11/18 - Extended Due Date | NO CLASS (obviously) | New Due Date: Reliable Transport Milestone 3 |
-| | New Due Date: Company Product Milestone 4 (Technical functionality 2) |
-| 11/20 - Kerberos | Slides: 13 Kerberos | [DELAYED to 4/15] DUE: Secure PRFC |
-| | | [CANCELED] READ: Intro to Kerberos |
-| | | [DELAYED to 4/15] PRFC: Choose Secure PRFC |
-| | | [DELAYED to 4/15] Lab 2: Secure Transport Milestone 1 (Key Exchange and Authentication) |
-| 11/25 - THANKSGIVING BREAK |  | DUE: Secure PRFC |
-| |  | PETF: Choose Secure PRFC |
-| |  | START [Lab 2: Secure Transport Milestone 1 (Key Exchange and Authentication)](Lab2Milestone1) |
-| 11/27 - THANKSGIVING BREAK| Slides: 12 Certificates | DUE: Secure Transport Milestone 1 (Key Exchange and Authentication) |
-| | | START [Secure Transport Milestone 2 (Confidentiality)](Lab2Milestone2) |
-| 12/2 - Zero Trust Networks | Slides: 14 Contemporary Network Architecture | DUE: Company Product Milestone 5 (technical functionality 3) |
+| 11/6 - TLS versions 1.2/1.3 | Slides: 11 TLS | DUE: Secure Transport Certificates |
+| | | Lab 2: [Secure Transport Handshake](Lab2Milestone1) |
+| 11/11 - IPSec | Slides: 12 IPSec | |
+| | | Lab 2: [Secure Transport PRFC Handshake](Lab2PrfcHandshake) |
+| 11/13 - Kerberos | Slides: 13 Kerberos | DUE: Secure Transport PRFC Handshake |
+| | | PETF: Pick PRFC |
+| | | Lab 2: [Secure Transport Bulk Data](Lab2Milestone2) |
+| | | Standardize Handshake |
+| 11/18 - TLS Visibility and Vulnerability | Slides: 14 TLS Issues | DUE: Secure Transport Handshake |
+| | Lab 2: [Secure Transport PRFC Bulk Data](Lab2PrfcBulkData) |
+| 11/20 - Kerberos | Slides: 13 Kerberos | DUE: Secure Transport PRFC Handshake |
+| | | PETF: Pick PRFC |
+| | | Standardize Secure Transport Bulk Data |
+| 11/25 - THANKSGIVING BREAK |  |  |
+| 11/27 - THANKSGIVING BREAK |  |  |
+| 12/2 - HTTPS 2.0 | Slides 14: HTTPS and HTTPS 2.0 | DUE: Secure Transport Final |
 | | | READ: Advanced Persistent Threats |
-| 12/4 - Lab Day | | POSTPONED: Secure Transport Milestone 2|
+| | | Lab 2: [Secure Transport PRFC Bulk Data](Lab2PrfcBulkData) |
 | | | ATTACKING LEVEL 4+: ANYTHING GOES! |
-| 12/11 - Final (6pm-9pm) | | DUE: Stealing Bitpoints |
-| | | DUE: Final Exam Report |
-
-READ: [Intro to HTTP](Readings#introduction-to-http)
-Slides: 03 The HTTP Protocol
+| 12/4 - Zero Trust Networks | Slides: 15 Contemporary Network Architecture | |
+| | | Final Project: Playground Network Scan/Analysis |
+| | | Extra Credit: Stealing Bitpoints |
+| 12/11 - Final (6pm-9pm) | | DUE: Final Project and Stolen Bitpoints |
 
 ## Grading and Grading Policies
 
