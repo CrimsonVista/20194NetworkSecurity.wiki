@@ -26,8 +26,7 @@ Moreover, because so many students do not have a significant engineering backgro
 | Date and Topic | Classroom | Assignments |
 |---|---|---|
 | 8/29 - Sockets | Teams and VM Setup | READ: [Intro to Python3](Readings#introduction-to-python3) |
-| | Form Teams | |
-| | | READ: [Intro to Sockets in Python](Readings#introduction-to-sockets-in-python) |
+| | Form Teams | READ: [Intro to Sockets in Python](Readings#introduction-to-sockets-in-python) |
 | | | Exercise: [Getting Started](Exercise1GettingStarted) |
 | 9/4 - Python3 | Slides: 01 Welcome | DUE: Getting Started  |
 | | | Exercise: [Escape Room with Sockets 1](Exercise2EscapeRoomSockets) |
