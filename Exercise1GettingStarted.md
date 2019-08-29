@@ -72,7 +72,7 @@ To use Python sockets, refer to the [documentation](Readings#introduction-to-soc
 
 If you aren't familiar with Python3, make sure you understand that you're sending _bytes_ not strings. So use b"" to indicate that.
 
-To complete this assignment, you need to connect to 192.168.200.57, port 19001. Once connected, use recv() (1024 bytes will be many times more than enough) to get the instruction message. Transmit back the requested information using send(), and then call recv() again to see a confirmation message. Send a b"YES" message if correct, or b"no" if you need to change it. Once you have it right, calling recv() should show you a b"SUBMITTED" message.
+To complete this assignment, you need to connect to 192.168.200.52, port 19001. Once connected, use recv() (1024 bytes will be many times more than enough) to get the instruction message. Transmit back the requested information using send(), and then call recv() again to see a confirmation message. Send a b"YES" message if correct, or b"no" if you need to change it. Once you have it right, calling recv() should show you a b"SUBMITTED" message.
 
 That's it! You just got your first 10 points of class!
 
