@@ -8,3 +8,5 @@ This page will be updated soon.
 * [[Playground Docs|Playground]]
 * [[XML to PRFC Script|Xml2Prfc]]
 * [[Class VM Setup|VmSetup]]
+
+* Slack: 20194-JHU-NetworkSecurity
