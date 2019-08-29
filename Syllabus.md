@@ -26,58 +26,56 @@ Moreover, because so many students do not have a significant engineering backgro
 | Date and Topic | Classroom | Assignments |
 |---|---|---|
 | 8/29 - Sockets | Teams and VM Setup | READ: [Intro to Python3](Readings#introduction-to-python3) |
+| | Form Teams | |
 | | | READ: [Intro to Sockets in Python](Readings#introduction-to-sockets-in-python) |
 | | | Exercise: [Getting Started](Exercise1GettingStarted) |
 | 9/4 - Python3 | Slides: 01 Welcome | DUE: Getting Started  |
 | | | Exercise: [Escape Room with Sockets 1](Exercise2EscapeRoomSockets) |
 | | | Help Section: Using the auto-grader |
-| 9/9 - TCP/IP | Slides: 02 Client-Server Architecture | DUE: Escape Room with Sockets 1 |
-| | In-Class Sockets Exercises | READ: [Intro to Python3's Asyncio](Readings#introduction-to-asyncio) |
-| | | Exercise: [Escape Room with Sockets](Exercise2EscapeRoomSockets) |
-| 9/11 - Asyncio/Protocols | In-class Protocols Exercises | DUE: Escape Room with Sockets |
-| | | READ: [Intro to Co-routines](Readings#introduction-to-python-coroutines) |
+| 9/9 - Asyncio/Protocols | In-Class Sockets Exercises | DUE: Escape Room with Sockets |
+| |  | READ: [Intro to Python3's Asyncio](Readings#introduction-to-asyncio) |
 | | | Exercise: [Escape Room with Asyncio](Exercise3EscapeRoomAsyncio) |
-| 9/16 - Python Co-routines | In-class yield and async exercises | DUE: Escape room with Asyncio |
-| | | READ: [Intro to HTTP](Readings#introduction-to-http) |
-| | | Exercise: [Escape room with asynchronous user input](Exercise4EscapeRoomAsychUserInput) |
-| 9/18 - Intro to HTTP | Slides: 03 The HTTP Protocol | DUE: Escape Room with asynchronous user input |
-| | In-class HTTP demo | READ: [HTTP proxying](Readings#http-proxy) |
-| | | Exercise:[Basic HTTP server](Exercise5BasicHTTPServer) |
-| 9/23 - Serialization | In-class exercises with serialization | READ: [Overlay networks, Intro to Playground](Playground) |
-| 9/25 - Intro to Playground | In-class demo of playground | DUE: Basic HTTP Server |
+| 9/11 - Python Co-routines | In-class Co-routines Exercises | DUE: Escape Room with Asyncio |
+| | | READ: [Intro to Co-routines](Readings#introduction-to-python-coroutines) |
+| | | Exercise: [Escape Room with Asynchronous User Input](Exercise4EscapeRoomAsychUserInput) |
+| 9/16 - Intro to Playground | In-class Playground exercises | DUE: Escape room with Async Input |
+| | | READ: [Overlay networks, Intro to Playground](Playground) |
+| | | Exercise: [Playground Conversion](Exercise5EscapeRoomPlayground) |
+| 9/18 - Serialization | In-class Serialization exercises | DUE: Escape Room over Playground |
+| | | READ: [Serialization](Readings#serialization) |
+| | | Exercise: [Escape room with Packets](Exercise6EscapeRoomPackets) |
+| 9/23 - Playground Applications and Bank | In-class bank walkthrough | DUE: Escape Room with Packets |
 | | | READ: [Playground Bank Docs](PlaygroundBitpointBank) |
-| | | Exercise: [Playground Conversion](Exercise6PlaygroundConversion) |
-| | | Help Section: Setting-up Playground |
-| 9/30 - Me Inc | In-class activity: Form Playground Start-up's | DUE: Playground Conversion |
-| | In-class activity: Form PETF | DUE: **Dr Nielon's last day to drop** |
-| | | READ: [Intro to Protocol Stacks](Readings#ProtocolStacks) |
-| | | READ: [Intro to Layer 2](Readings#Layer2) |
-| | | Help Section: Team bank accounts |
-| | | Lab0: [Team Product Milestone 1](Lab0Milestone1) (Contract) | 
-| | | PETF: Addresses and Ports |
+| | | Exercise: [Escape Room with Admission Fee](Exercise7EscapeRoomAdmission) |
+| 9/25 - Standards, the IETF, and RFC's | Form PETF | DUE: Escape Room with Admission |
+| | PRFC tool | READ: [Intro to technical specifications](Readings#TechSpecs) |
+| | | Exercise: [Escape Room PRFC](Exercise8EscapeRoomPrfc) |
+| 9/30 - Network Stacks and OSI Model | Slides: 04 Network Stacks | DUE: Escape Room PRFC  |
+| | Team bank accounts | READ: [Intro to Protocol Stacks](Readings#ProtocolStacks) |
+| | | Exercise: [Standardize Escape Room](Exercise9StandardizeEscapeRoom) |
 | | | ATTACKING LEVEL 1: Eavesdropping |
-| 10/2 - Network Stacks and Ethernet | Slides: 04 Network Stacks | DUE: Team Product Milestone 1 (Contract) |
-| | Slides: 05 Layer 1,2: Ethernet | READ: [Intro to technical specifications](Readings#TechSpecs) |
-| | In-class Quiz 1: 7-layer OSI Model | READ: [Internet Protocol (IPv4) Specs](Readings#IPv4) |
-| | | La0b: [Team Product Milestone 2](Lab0Milestone2) (PRFC) |
-| | | Help Section: PRFC |
-| 10/7 - Internet Protocol (v4 and v6) | Slides: 06 Layer 3: IP | READ: [TCP Specs](Readings#TCP) |
-| | In-class Quiz 2: IPv4 | |
-| 10/9 - Transmission Control Protocol | Slides: 07 Layer 4: TCP | DUE: Team Product Milestone 2 (PRFC) |
-| | In-class Quiz 3: TCP | READ: [Intro to Firewalls](Readings#Intro-To-Firewalls) |
-| | | Lab 0: [Team Product Milestone 3](Lab0Milestone3) (Technical functionality 1) |
-| | | Lab 1: [Reliable Transport PRFC](Lab1Prfc) |
+| 10/2 - Ethernet | Slides: 05 Layer 1,2: Ethernet | DUE: Standardize Escape Room |
+| | | READ: [Intro to Layer 2](Readings#Layer2) |
+| | | Exercise: [Monitor Playground Traffic](Exercise10MonitorPlayground) |
+| 10/7 - Internet Protocol (v4 and v6) | Slides: 06 Layer 3: IP | DUE: Monitoring Report |
+| | | READ: [Internet Protocol (IPv4) Specs](Readings#IPv4) |
+| | | READ: [TCP Specs](Readings#TCP) |
+| 10/9 - Transmission Control Protocol | Slides: 07 Layer 4: TCP | |
+| | | READ: [Intro to Firewalls](Readings#Intro-To-Firewalls) |
+| | | Lab 1: [Reliable Transport Handshake](Lab1Milestone1) |
 | 10/14 - TCP/IP, Firewalls, and Eavesdropping | Slides: 08 Gateways, Firewalls, and Proxies | READ: [L7 Firewalls](Readings#Advanced-Firewalls) |
-| | In-class Quiz 4: Firewalls | |
 | | | Attacking Level 2: Password Cracking |
-| 10/16 - Advanced Firewalls and Network Architecture | Slides: 08 Gateways, Firewalls, and Proxies | DUE: Reliable Transport PRFC |
+| | | Lab 1: [Reliable Transport PRFC Handshake](Lab1PrfcHandshake) (PRFC handshake) |
+| 10/16 - Reliable Delivery Revisited | Slides 07 Layer 4: TCP | DUE: Reliable Transport PRFC Handshake |
 | | | READ: [Crypto Review 1](Readings#Symmetric-Crypto) |
 | | | PETF: Pick PRFC, establish update protocol |
-| | | Lab 1: [Reliable Transport Milestone 1](Lab1Milestone1) (handshake) |
-| | | Help Section: Inserting a "stack" into playground, logging, debugging |
-| 10/21 | | |
-| 10/23 | | |
-| 10/28 - Cryptography 1 | Slides: 09: Hashing and Symmetric Encryption | DUE: Company Product Milestone 3 (Technical functionality 1) |
+| | | Lab 1: [Reliable Transport Error-free Delivery and Shutdown](Lab1Milestone2) |
+| 10/21 - Advanced Firewalls and Network Architecture | Slides: 08 Gateways, Firewalls, and Proxies  | DUE: Reliable Layer Handshake |
+| | | Lab 1: [Reliable Transport PRFC Delivery](Lab1PrfcDelivery) (PRFC delivery) |
+| 10/23 -  | Slides: 09: Hashing and Symmetric Encryption | DUE: Reliable Transport PRFC Delivery |
+| | | PETF: Pick PRFC |
+| | | Lab 1: [Reliable Transport Error-handling Delivery and Shutdown](Lab1Milestone3) |
+| 10/28 - Cryptography 1 |  | DUE: Company Product Milestone 3 (Technical functionality 1) |
 | | In-class Quiz 5: Symmetric Encryption | READ: [Crypto Review 2](Readings#Asymmetric-Crypto)  |
 | | | Lab 0: [Team Product Milestone 4](Lab0Milestone4) (Technical functionality 2) |
 | | | Help Section: VM Access, Class Switch |
@@ -112,6 +110,9 @@ Moreover, because so many students do not have a significant engineering backgro
 | | | ATTACKING LEVEL 4+: ANYTHING GOES! |
 | 12/11 - Final (6pm-9pm) | | DUE: Stealing Bitpoints |
 | | | DUE: Final Exam Report |
+
+READ: [Intro to HTTP](Readings#introduction-to-http)
+Slides: 03 The HTTP Protocol
 
 ## Grading and Grading Policies
 
