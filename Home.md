@@ -9,4 +9,4 @@ This page will be updated soon.
 * [[XML to PRFC Script|Xml2Prfc]]
 * [[Class VM Setup|VmSetup]]
 
-* Slack: 20194-JHU-NetworkSecurity
+* Slack: 20194-jhu-netsec
