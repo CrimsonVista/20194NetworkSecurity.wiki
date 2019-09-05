@@ -67,6 +67,7 @@ The escape room code provided is only used for local operations. What if you wan
 The first thing you need to do is read the assignment about sockets. You need to understand the following:
 
 1. `socket.connect`
+1. `socket.bind`
 1. `socket.listen`
 1. `socket.accept`
 1. `socket.recv`
@@ -119,7 +120,7 @@ On the client side, things are conceptually easier. All you need to do is use a 
 
 Now, for auto grading, you do NOT need the server, per-se. Instead, you will create a client that will operate as both a client and a server. Here is how your client must work in order to get full credit
 
-1. Your client must connect from a class VM to 192.168.200.52
+1. Your client must connect from a class VM to 192.168.200.52 port 19002
 1. The server will ask you for your name. 
 1. Your client must submit a name. This name must be recognizable, as it will be used to assign grades.
 1. The server will start transmitting data and a request for a command.
@@ -127,6 +128,8 @@ Now, for auto grading, you do NOT need the server, per-se. Instead, you will cre
 1. The server will report any output and a success message. The client _must_ pause at least 0.25 seconds after sending the last command before moving onto the next section. I recommend `time.sleep(0.25)`.
 1. The server will then begin to issue commands to your client. You need to pass these commands to an EscapeRoomGame, get the results, and send them back to the server
 1. The server will perform a series of commands, eventually exiting the room, and then sending a success message
+
+Although the server will send a success message, from the client side, you only need to stay connected as long as the game is running. Once the server escapes, you have completed the assignment
 
 As before, make sure that ALL output of any kind has "<EOL>\n" appended to it. The server will try to send back error messages, but it is unlikely that you will completely figure out what goes wrong without thinking through it carefully.
 
