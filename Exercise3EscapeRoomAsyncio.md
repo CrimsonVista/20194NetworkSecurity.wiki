@@ -59,20 +59,20 @@ You need to create your client and server to work with the autograder (or create
 1. Your client will connect to the autograde server on 192.168.200.52:19003.
 1. The Autograde Server will transmit a human readable message asking you to submit a command.
 1. For running your test, your response MUST be:  `SUBMIT,<name>,<email>,<team number>,<N>` where N is your port from the first step.
-1. The Autograde Server will respond with "SUBMIT: OK, <test_id>" or "SUBMIT: FAIL, <reason>". You should only proceed if it responds "SUBMIT: OK, <test_id>"
+1. The Autograde Server will respond with `SUBMIT: OK, <test_id>` or `SUBMIT: FAIL, <reason>`. You should only proceed if it responds `SUBMIT: OK, <test_id>`
 1. Once you get the OK, you should submit steps that BOTH _get the hammer_ and escape the room. You can submit your steps in any order so long as you successfully exit the room.
-1. Once you exit the room, the Autograde Server will send any final messages from the game followed by a "CLIENT TEST: OK" or if you died/had an error, "CLIENT TEST: FAIL, <reason>". You should only proceed if it responds "CLIENT TEST: OK"
+1. Once you exit the room, the Autograde Server will send any final messages from the game followed by a `CLIENT TEST: OK` or if you died/had an error, `CLIENT TEST: FAIL, <reason>`. You should only proceed if it responds `CLIENT TEST: OK`
 1. Once you get the OK, the Autograde Server will launch an Autograde Client that connects to your Student Server on port N.
 1. Your student server does not need to do any special I/O. Upon connection from the client, it should simply redirect output from the EscapeRoom game object using the `output=write_function` pattern from exercise 2. Any messages received should be sent to the game through the `game.command` pattern also from exercise 2.
 1. Your student server can close the connection once the game is over, either because of escaping or dying.
-1. Once the Autograde client finishes, the Autograde server will send a "SERVER TEST: OK" or a "SERVER TEST: FAIL, <reason>". If you get the "SERVER TEST: OK", you successfully completed the assignment.
+1. Once the Autograde client finishes, the Autograde server will send a `SERVER TEST: OK` or a `SERVER TEST: FAIL, <reason>`. If you get the `SERVER TEST: OK`, you successfully completed the assignment.
 
 Once you have completed the test, you can always find out if you passed or failed by performing the following protocol:
 
 1. Connect your client to the autograde server
 1. The autograde server will send a human readable string asking you to submit a command
 1. Your client will transmit, `RESULT,<test_id>`. You must submit the test_id received from your original submission.
-1. The server will respond "TEST: PASS" or "TEST: FAIL". It will not have the reason you didn't pass, so you should pay attention to the output from when you run your test.
+1. The server will respond `TEST: PASS` or `TEST: FAIL`. It will not have the reason you didn't pass, so you should pay attention to the output from when you run your test.
 
 # Grading
 If you pass the test you will get 10 points.
