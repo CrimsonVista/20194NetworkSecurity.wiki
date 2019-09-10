@@ -19,6 +19,35 @@ The answer to this question is Asyncio itself. When you connect to a server or c
 Like it was stated, Asyncio is 'event driven', when you create an instance of your server or client, Asyncio generates an instance of your server class and first calls the `connection_made` method and returns the transport object with which you can read or write data over the network. 
 The `data_received` method gets called when either you client or server instance "receives" data. Thus with this event driven you can program a server or client to be far more responsive and quicker in its execution. 
 This is a very important concept that you must understand, if you do not, come talk to the TA or the professor and get this concept cleared.
+### Part 5: Echo Examples
+There are two files under `src\samples` that are an echo client and echo server each. Lets start by looking at the echo server. The first thing you see is a class definition for an `EchoServer`, this is basically a template of an *instance* that the event loop will generate for us. For now, ignore the `__init__` method and look at the `connection_made` method. When you ask the `event_loop` to *create* an instance of this class, the first method it calls is the `connection_made` method of the EchoServer class. The transport object that is being returned to you in this method is all happening under the hood with asyncio and the event loop. This is very similar to automatic gear shift car, where its shifting gears for you, without any manual intervention from your part. (I don't know why I'm making so many car analogies, THEY JUST FIT). If you read the client file as well, you'd notice that it too has a `connection_made` method, this is because for a connection to be made and established, both a client and server need to connect to each other. However, you will also notice that the definitions for the methods are actually different. There is a reason behind this, depending on the nature of the connection, in certain cases, the client sends the server a message telling the server that it has a connection. In the case of this assignment however, you server actually sends a message to the client, when the client connects to it. This is an important part of the assignment and I will refer to it later. 
+Server:
+```
+def connection_made(self, transport):
+     self.transport = transport
+```
+Client:
+```
+def connection_made(self, transport):
+     self.transport = transport
+     self.transport.write("Isn't this the best class ever?!".encode())
+```
+So what is actually going on, to break it down, the event loop in the client code starts to establish a connection. The event loop accordingly, calls the `connection_made` method within the client class. Concurrently, the server notices a new inbound connection and calls its own `connection_made` method. 
+
+BUT WAIT THERES MORE!!!
+
+Because the client sent data over the network using the transport object, the server event loop noticed inbound data. As a result it called the `data_received` method:
+
+Server:
+```
+def data_received(self, data):
+     self.transport.write(data)
+```
+Accordingly, the event loop executed the code defined in the `data_received` method, and sent the data it received back to the client that send it using the transport object it received using the `connection_made` method. The client event loop responds in a similar way, due to the new inbound data and calls its own `data_received` method. 
+
+As for the other code you see in the both files, most of it relates to acquiring an event loop and then creating instances of both your client and server class. You must note here, that this is not necessarily the way you must implement your code for the assignment. The code written at the end was for simplicity for the sake of this wiki. Feel free to talk to the TA or the professor on how this part must be written. (Don't worry, its not that different, the documentation may give you the answer too!)
+
+
 ### Part 5: Switching to Asyncio
 This is where the meat of the assignment lies, you have to create a Escape Room Server and Client using Asyncio. 
 There are five major steps of the assignment:
