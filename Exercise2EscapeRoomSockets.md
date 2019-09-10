@@ -86,13 +86,13 @@ In the current format, the code looks like this:
     game.start()
     while game.status == "playing":
         command = input(">> ")
-        output = game.command(command)
+        game.command(command)
 
 What's going on here is that we create an EscapeRoomGame object, called `game`, start the game, and then run the game in a while loop until it's done.
 
 Notice the `input` command. It prints out `>> ` to the screen, reads input from the keyboard, and returns it (stored, in this example, in `command`). The command is then passed to the game's command processing function, also called `command()`.
 
-You need to create a server. The `accept` command will provide you with a socket with inputs and outputs. So, instead of using `input` to write out `>>` to the screen, you will need to use the `socket.send` to send that to the client. You will also need to receive data using `socket.recv`.
+You need to create a server. The `accept` command will provide you with a socket with inputs and outputs. Then, instead of using `input` to get user input, you will receive input from `socket.recv`. (There's no need to send the `>>` to the client. The client can get input from the screen however it chooses)..
 
 If you experiment with socket a bit, this should make a lot of sense.
 
