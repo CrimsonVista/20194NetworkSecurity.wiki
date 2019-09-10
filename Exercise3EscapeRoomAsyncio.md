@@ -48,7 +48,7 @@ Accordingly, the event loop executed the code defined in the `data_received` met
 As for the other code you see in the both files, most of it relates to acquiring an event loop and then creating instances of both your client and server class. You must note here, that this is not necessarily the way you must implement your code for the assignment. The code written at the end was for simplicity for the sake of this wiki. Feel free to talk to the TA or the professor on how this part must be written. (Don't worry, its not that different, the documentation may give you the answer too!)
 
 
-### Part 5: Switching to Asyncio
+### Part 6: Switching to Asyncio
 This is where the meat of the assignment lies, you have to create a Escape Room Server and Client using Asyncio. 
 There are five major steps of the assignment:
 1. First connect to the autograding server on 192.168.200.52:19003
