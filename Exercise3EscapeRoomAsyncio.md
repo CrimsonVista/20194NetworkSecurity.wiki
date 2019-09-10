@@ -60,7 +60,7 @@ You need to create your client and server to work with the autograder (or create
 1. The Autograde Server will transmit a human readable message asking you to submit a command.
 1. For running your test, your response MUST be:  `SUBMIT,<name>,<email>,<team number>,<N>` where N is your port from the first step.
 1. The Autograde Server will respond with `SUBMIT: OK, <test_id>` or `SUBMIT: FAIL, <reason>`. You should only proceed if it responds `SUBMIT: OK, <test_id>`
-1. Once you get the OK, you should submit steps that BOTH _get the hammer_ and escape the room. You can submit your steps in any order so long as you successfully exit the room.
+1. Once you get the OK, you should submit steps that BOTH _get the hammer_ and escape the room. You can submit your steps in any order so long as you successfully exit the room (and get the hammer).
 1. Once you exit the room, the Autograde Server will send any final messages from the game followed by a `CLIENT TEST: OK` or if you died/had an error, `CLIENT TEST: FAIL, <reason>`. You should only proceed if it responds `CLIENT TEST: OK`
 1. Once you get the OK, the Autograde Server will launch an Autograde Client that connects to your Student Server on port N.
 1. Your student server does not need to do any special I/O. Upon connection from the client, it should simply redirect output from the EscapeRoom game object using the `output=write_function` pattern from exercise 2. Any messages received should be sent to the game through the `game.command` pattern also from exercise 2.
