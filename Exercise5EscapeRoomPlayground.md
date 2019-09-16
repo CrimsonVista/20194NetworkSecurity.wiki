@@ -62,7 +62,7 @@ All playground networking controls are accessible through the `pnetworking` comm
 
 To initialize your playground network, execute the following command
 
-    [~/netsec_env] (netsec_env) > pnetworking initialize local
+    [~/netsec_env] (netsec_env) > pnetworking initialize instance
 
 You should get a message that this succeeded, but you can always check by running the status command:
 
