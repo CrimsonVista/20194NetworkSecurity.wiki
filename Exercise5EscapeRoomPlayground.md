@@ -177,4 +177,26 @@ We will also walk through some of this in class.
 
 ## Conversion
 
-Convert your Escape Room code from Exercise 4 by changing any `loop.create_server` and `loop.create_connection` commands over to the playground equivalents.
+In it's default form, playground can be used instead of typical TCP/IP **almost** exactly the same.
+
+The easy part is to replace:
+
+* `loop.create_server` with `playground.create_server`
+* and `loop.create_connection` with `playground.create_connection`
+
+But there are a couple of other minor changes you need to make and be aware of.
+
+1. You CANNOT use `host=''` or `host='127.0.0.1'`. Playground does not use `127.0.0.1` and, in the interest of being explicit, it does not allow `host=''` either. For servers, please _leave out the host parameter altogether_, or use the Playground address, or use `localhost`. The `localhost` keyword is just a special word that tells Playground to look for the "default" NIC's address.
+
+1. Currently, Playground is not using "sessions" like TCP is. You'll learn more about this when we talk about TCP and handshakes. But in short, _there is no connection_, and there won't be until you create the TCP replacement layer. This has two important consequences. (1), the server doesn't know the client is there until it receives data, so the client must ALWAYS speak first. (2) the client will happily report `connection_made()` without that meaning anything useful. So just because your `connection_made` is getting called on the client side doesn't mean you put in the right address, port, etc.
+
+This last point means that you need to modify your client to speak first, even if the server normally speaks first. You can always send an empty command, e.g., `transport.write("<EOL>\n")` right in the client's `connection_made()` method.
+
+That's a lot of explanation, but the changes are still very small. In short, they are:
+
+1. Change `loop` to `playground` for all `create_connection` and `create_server`
+1. Change any `host=""` or `host="127.0.0.1"` to `host="localhost"`
+1. Add a `transport.write("<EOL>\n")` to your client protocol's `connection_made` method to alert the server to its presence
+
+
+
