@@ -218,5 +218,5 @@ That's a lot of explanation, but the changes are still very small. In short, the
 1. Change any `host=""` or `host="127.0.0.1"` to `host="localhost"`
 1. Add a `transport.write("<EOL>\n")` to your client protocol's `connection_made` method to alert the server to its presence
 
-
+And as a final note, the playground address of the autograde server is `20194.0.0.19000`. Remember, once you're in Playground, TCP/IP doesn't exist anymore! You can't connect to this autograde server on 192.168.200.52, because that address doesn't exist in playground!
 
