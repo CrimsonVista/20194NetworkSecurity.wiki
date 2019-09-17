@@ -162,11 +162,31 @@ Run `pnetworking status` again, and you should see both devices configured but d
 
 This status tells you that we have a switch running and a vnic connected to it claiming the address `20191.10.20.30`. That's good! We now have a working playground networking!
 
-As hinted at earlier, there are API's for writing programs that communicate over the Playground network instead of TCP/IP. We won't cover that here.
-
 ## Connecting to the Switch
 
-Once you have Playground installed, please connect to the class Playground switch:
+On your VM, please install playground like we talked about in class, and as covered in the tutorial above. Much of it will be exactly the same. The biggest difference is that you won't use a "managed" switch.
+
+In pnetworking, nic's and switches are connected by _name_. So, how do you connect to a switch that _isn't in your local pnetworking config_? That is, the class switch isn't managed by your pnetworking. So how can you connect to it?
+
+That answer is, you create a "dummy" version of the switch in your own configuration. The dummy version is to create a name that represents the real switch somewhere else. Because it's a dummy version, it will always say that it's "on". Maybe some day pnetworking will have something more advanced, but this is the best we can do for now.
+
+So, once pnetworking is configured, add the class switch like this:
+
+    pnetworking add class_switch switch remote 192.168.200.52 9090
+
+When you do pnetworking status, it will show something like:
+
+    switch class_switch:
+             Status: Enabled
+             Auto-Enable: True
+             PNMS Managed: False
+             TCP Location: 192.168.200.52:9090
+
+Don't be fooled by "Status: Enabled". Remember, this is a dummy! You will be able to tell if the switch is "up" and "live" because when you connect your nic to it, it will say "live" if there's an actual connection.
+
+Once this class switch is added, you connect your nic to it just like you would a local switch, e.g., `pnetworking config my_nic connect class_switch`.
+
+To repeat, the class switch is at the following address:
 
 * IP: 192.168.200.52
 * Port: 9090
