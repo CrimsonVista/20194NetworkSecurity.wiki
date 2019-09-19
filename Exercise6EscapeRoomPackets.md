@@ -122,3 +122,20 @@ Once you have them written, you should write a client and server for the game th
 
 ## Part 5: Sending the Autograde Server your Packet File
 
+*WARNING*: DO _NOT_ put any code in the packets file except for your packet classes, and DO _NOT_ write any "evil" code into your packet file. I will be importing your code directly. You could delete files, change the autograder, etc. Please don't do so. Although I am running this in a VM, and could restore any lost data, I can't have you, for example, poking around in other people's scores.
+
+**WARNING**: If I find out that anyone has sent me an "evil" file for _any_ reason, I will immediately fail you, send your name to the university, and potentially see about turning your name over to civil authorities for violations under the CFAA or other criminal statutes. We _will_ do some ethical hacking in this class, but this assignment is NOT one of them. As part of this assignment, you will send an email to the TA acknowledging that you have read these warnings, understand them, and agree to not transmit any code for spying, altering data, or any other inappropriate activity and that doing so would result in the penalties listed above.
+
+With that warning out of the way (please take it seriously), you can now complete the assignment. You need to modify your autograde client to read the data of your packets file and transmit it (as binary) in the `packet_file` field of the test start packet. The code might look something like this:
+
+    packet = AutogradeStartTest(name="my name", email="my email", team=n, port=nnnn)
+    with open("my_packet_file.py", "rb") as f:
+        packet.packet_file = f.read()
+
+If you've set up your client and server correctly for the game, my auto grader will be able to use them to interface with you. If you've done something wrong... hopefully you will get an error.
+
+Upon completion of the client test, you will get another `AutogradeTestStatus` with both `submit_status` and `client_status` set. After completion of the server test, you will get an `AutogradeTestStatus` with all three status set.
+
+## Part 6: Checking Your Result
+
+You can check your submission by submitting a `AutogradeResultRequest` with the appropriate `test_id`. You will receive a `AutogradeResultResponse` with the result.
