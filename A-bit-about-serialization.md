@@ -1,1 +1,0 @@
-[A bit about serialization](https://github.com/CrimsonVista/20194NetworkSecurity/wiki/Serialization)
