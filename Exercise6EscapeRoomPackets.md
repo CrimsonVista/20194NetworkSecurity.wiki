@@ -12,6 +12,11 @@ Like we talked about in class, you need to start working with packets in your ne
 
 You should first read up on the playground docs. They can be found here.
 
+## A bit about serialization
+
+If you need a refresher about serialization or haven't understood the topic, look at this blurb to read more
+https://github.com/CrimsonVista/20194NetworkSecurity/wiki/Serialization
+
 ## Part 1: Getting Set Up
 
 First, go to the samples code and get the following two files:
