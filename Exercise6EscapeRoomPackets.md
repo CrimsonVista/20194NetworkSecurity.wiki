@@ -92,7 +92,8 @@ This can be a little confusing, so let me help you. Your file should look someth
             return cls( # whatever arguments needed to construct the packet)
         
         def command(self):
-            return # whatever you need to get the command for the game
+            # MUST RETURN A STRING!
+            return # whatever you need to get the command for the game.
         
     class GameResponsePacket(PacketType):
         DEFINITION_IDENTIFIER = # whatever you want
@@ -107,12 +108,15 @@ This can be a little confusing, so let me help you. Your file should look someth
             return cls( # whatever you need to construct the packet )
         
         def game_over(self):
+            # MUST RETURN A BOOL
             return # whatever you need to do to determine if the game is over
         
         def status(self):
+            # MUST RETURN game.status (as a string)
             return # whatever you need to do to return the status
         
         def response(self):
+            # MUST return game response as a string
             return # whatever you need to do to return the response
 
 You can literally copy the above code into a file and save it. Then, fill in all the parts that are comments. Note that you can choose any fields you want, so long as you can construct the packet with a single command string for the command packet and a response string and status string for the response packet.
