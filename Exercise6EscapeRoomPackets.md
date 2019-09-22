@@ -119,6 +119,8 @@ You can literally copy the above code into a file and save it. Then, fill in all
 
 You can have more fields than these, by the way, so long as they are either optional or can be created with default values. For example, perhaps you'd like to include the time in a packet so you can see how long (approximately) it took you to get it. You can use `time.time()` to get the current time and automatically add that to a field inside the function `create_game_command_packet` or `create_game_response_packet`.
 
+If your submit status is 1, then after your client sends the first packet and once your client receives the first packet in `data_received`, the client should start sending `GameCommand` packets and expect `GameResponse` packets in return
+
 Also, note that if you have a field for the status, it cannot be called `status` because there is already a method with that name.
 
 You __MUST__ define the methods you see above. My code will rely on these functions.
