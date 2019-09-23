@@ -43,13 +43,14 @@ Moreover, because so many students do not have a significant engineering backgro
 | 9/18 - Serialization | In-class Serialization exercises | DUE: Escape Room over Playground |
 | | | READ: [Serialization](Readings#serialization) |
 | | | Exercise: [Escape room with Packets](Exercise6EscapeRoomPackets) |
-| 9/23 - Playground Applications and Bank | In-class bank walkthrough | DUE: Escape Room with Packets |
+| 9/23 - Playground Applications and Bank | In-class bank walkthrough |  |
 | | | READ: [Playground Bank Docs](PlaygroundBitpointBank) |
-| | | Exercise: [Escape Room with Admission Fee](Exercise7EscapeRoomAdmission) |
-| 9/25 - Standards, the IETF, and RFC's | Form PETF | DUE: Escape Room with Admission |
+| | | In class, work on PRFC's and Standards |
+| 9/25 - Standards, the IETF, and RFC's | Form PETF | DUE: Escape Room with Packets |
 | | PRFC tool | READ: [Intro to technical specifications](Readings#TechSpecs) |
-| | | Exercise: [Escape Room PRFC](Exercise8EscapeRoomPrfc) |
-| 9/30 - Network Stacks and OSI Model | Slides: 04 Network Stacks | DUE: Escape Room PRFC  |
+| | | In class PRFC work |
+| | | Exercise: [Escape Room with Admission Fee](Exercise7EscapeRoomAdmission) |
+| 9/30 - Network Stacks and OSI Model | Slides: 04 Network Stacks | DUE: Escape Room with Admission  |
 | | Team bank accounts | READ: [Intro to Protocol Stacks](Readings#ProtocolStacks) |
 | | | PETF pick PRFC, establish update protocol |
 | | | Exercise: [Standardize Escape Room](Exercise9StandardizeEscapeRoom) |
