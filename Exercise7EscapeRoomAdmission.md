@@ -28,14 +28,20 @@ For the game:
 1. The game server sends back a packet with a unique id, and an amount to pay to play. I won't pay more than 10 bitpoints to play, so be careful what you ask for.
 1. The game client gets a receipt and receipt signature indicating payment with the memo field set to the unique id. It sends this receipt/signature to the server.
 1. The game server, if the amount is correct and the id is correct, now permits the user to play.
-1. If the payment is correct, the game proceeds normally with game commands and responses until the game is over
+1. If the payment is correct, the game proceeds normally with game commands and responses until the game is over. The server should close the connection (without sessions, it just shuts down its own protocol).
 1. IF THE PAYMENT IS WRONG, the game sends back a response packet with the response set to empty and the status set to `"dead"`
 
 To make this work with the autograder, please do the following:
 
 1. Use the same autograder packets as for the previous lab. The first packet is the `AutogradeStartTest`
-1. Just like the previous lab, you will transmit your "packet" file in the `AutogradeStartTest`
-1. HOWEVER, you do not have to define any particular packets. Instead, you must provide the following APIs:
+1. Just like the previous lab, you will transmit your "packet" file in the `AutogradeStartTest`. However, this packet file will be a little bit different; please see the specifications below.
+1. Once you receive the `AutogradeTestStatus` indicating that submission was successful, you need to send your packet for requesting to start a game.
+1. You will receive a packet with info about paying the bank.
+1. Once the bank is paid, send the receipt and receipt signature to the autograder. This will start the protocol described above with the autograder as the game server. You will be tested on both correct and incorrect bank responses. Each new packet indicating a desire to play should start the protocol above.
+1. Once the client has escaped, you will receive the `AutogradeTestStatus` with indicating that the server side was also successful.
+
+The the packet file, I don't know how many packet types you have or what their names are. So, please use the following factory functions defined within your packet file.
+
 1. FIRST:, a function `create_game_init_packet(username)` that creates a packet for initiating the game. If your users must login, please create a test username that does not require it, or can have it hardcoded.
 1. SECOND:, a function `process_game_init(pkt)` that returns the username
 1. THIRD:, a function `create_game_require_pay_packet(unique_id, account, amount)` that will produce a packet that requests a particular amount from the bank
