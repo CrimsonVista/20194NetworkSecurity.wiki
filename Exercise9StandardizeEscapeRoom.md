@@ -27,3 +27,7 @@ There is technically no due date on this, but as you can't finish the assignment
 ## That's It!
 
 Once I have the PRFC, I will set up an autograder. Again, everything should work exactly like in exercise 7. All we're doing here is standardizing our packets.
+
+As usual: 20194.0.0.19000 and port 19008
+
+Some will notice this is named exercise 9. That's because I cancelled one exercise. So it's technically exercise 8 but I'm not renaming the page.
