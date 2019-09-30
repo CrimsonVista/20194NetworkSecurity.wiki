@@ -1,9 +1,9 @@
-# Exercise 8: Escape Room with Payment
+# Exercise 9: Escape Room Standardized
 
 |||
 |---|---|
-| Assigned | 9/25/2019 |
-| Due | 9/30/2019 |
+| Assigned | 9/30/2019 |
+| Due | 10/2/2019 |
 | Points | 25 |
 
 ## Overview
