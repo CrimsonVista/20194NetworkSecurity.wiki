@@ -17,7 +17,7 @@ The ISIS description is generic. Here is a more detailed description of what we 
 * Secure network protocols in network stacks
 * Applied cryptography in network communications
 * Network architecture, including firewalls
-* Attacks on "secure" networks
+* Data Security
 
 Moreover, because so many students do not have a significant engineering background, the first several weeks of the class will cover client-server programming using the Python language.
 
@@ -28,7 +28,7 @@ Moreover, because so many students do not have a significant engineering backgro
 | 8/29 - Sockets | Teams and VM Setup | READ: [Intro to Python3](Readings#introduction-to-python3) |
 | | Form Teams | READ: [Intro to Sockets in Python](Readings#introduction-to-sockets-in-python) |
 | | | Exercise: [Getting Started](Exercise1GettingStarted) |
-| 9/4 - Python3 | Slides: 01 Welcome | DUE: Getting Started  |
+| 9/4 - Python3 | In class Python Exercises | DUE: Getting Started  |
 | | | Exercise: [Escape Room with Sockets 1](Exercise2EscapeRoomSockets) |
 | | | Help Section: Using the auto-grader |
 | 9/9 - Asyncio/Protocols | In-Class Sockets Exercises | DUE: Escape Room with Sockets |
@@ -50,13 +50,12 @@ Moreover, because so many students do not have a significant engineering backgro
 | | PRFC tool | READ: [Intro to technical specifications](Readings#TechSpecs) |
 | | | In class PRFC work |
 | | | Exercise: [Escape Room with Admission Fee](Exercise7EscapeRoomAdmission) |
-| 9/30 - Network Stacks and OSI Model | Slides: 04 Network Stacks | DUE: Escape Room with Admission  |
+| 9/30 - Network Stacks and OSI Model | Slides: 01 Welcome and 02 Stacks | DUE: Escape Room with Admission  |
 | | Team bank accounts | READ: [Intro to Protocol Stacks](Readings#ProtocolStacks) |
 | | | PETF pick PRFC, establish update protocol |
 | | | Exercise: [Standardize Escape Room](Exercise9StandardizeEscapeRoom) |
 | | | ATTACKING LEVEL 1: Eavesdropping |
-| 10/2 - Ethernet | Slides: 05 Layer 1,2: Ethernet | DUE: Standardize Escape Room |
-| | | READ: [Intro to Layer 2](Readings#Layer2) |
+| 10/2 - Ethernet | Eavesdropping | DUE: Standardize Escape Room |
 | | | Exercise: [Monitor Playground Traffic](Exercise10MonitorPlayground) |
 | 10/7 - Internet Protocol (v4 and v6) | Slides: 06 Layer 3: IP | DUE: Monitoring Report |
 | | | READ: [Internet Protocol (IPv4) Specs](Readings#IPv4) |
