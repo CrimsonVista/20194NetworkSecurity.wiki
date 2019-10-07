@@ -223,7 +223,7 @@ The `family` parameter is useful for when you want to control the network stack 
 
 Another way is to include the stack name directly in the Playground address.
 
-    playground.create_connection(factory, "passthrough://20191.1.2.3", 101)
+    playground.create_connection(factory, "passthrough://20194.1.2.3", 101)
 
 This is convenient for many client situations. However, because the host is often not specified for a server, it's not always a great solution for servers.
 
