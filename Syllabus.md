@@ -57,13 +57,11 @@ Moreover, because so many students do not have a significant engineering backgro
 | | | ATTACKING LEVEL 1: Eavesdropping |
 | 10/2 - Ethernet | Eavesdropping | DUE: Standardize Escape Room |
 | | | Exercise: [Monitor Playground Traffic](Exercise10MonitorPlayground) |
-| 10/7 - Introduction to TCP/IP | Slides: 06 Layer 3: IP | DUE: Monitoring Report |
+| 10/7 - Introduction to TCP/IP | | DUE: Monitoring Report |
 | | | READ: [Internet Protocol (IPv4) Specs](Readings#IPv4) |
 | | | READ: [TCP Specs](Readings#TCP) |
 | | | Lab 1: [Reliable Transport Handshake](Lab1Milestone1) |
-| 10/9 - Transmission Control Protocol | Slides: 07 Layer 4: TCP | |
-| | | READ: [Intro to Firewalls](Readings#Intro-To-Firewalls) |
-| | | Lab 1: [Reliable Transport Handshake](Lab1Milestone1) |
+| 10/9 - Transmission Control Protocol | Slides: 04 Intro to Data Security and Privacy | |
 | 10/14 - TCP/IP, Firewalls, and Eavesdropping | Slides: 08 Gateways, Firewalls, and Proxies | READ: [L7 Firewalls](Readings#Advanced-Firewalls) |
 | | | Attacking Level 2: Password Cracking |
 | | | Lab 1: [Reliable Transport PRFC Handshake](Lab1PrfcHandshake) |
