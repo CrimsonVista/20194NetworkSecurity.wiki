@@ -62,14 +62,10 @@ Moreover, because so many students do not have a significant engineering backgro
 | | | READ: [TCP Specs](Readings#TCP) |
 | | | Lab 1: [Reliable Transport Handshake](Lab1Milestone1) |
 | 10/9 - Transmission Control Protocol | Slides: 04 Intro to Data Security and Privacy | |
-| 10/14 - TCP/IP, Firewalls, and Eavesdropping | Slides: 08 Gateways, Firewalls, and Proxies | READ: [L7 Firewalls](Readings#Advanced-Firewalls) |
+| 10/14 - TCP/IP, Firewalls, and Eavesdropping | Slides: 05 Data Governance in Data Security | |
 | | | Attacking Level 2: Password Cracking |
-| | | Lab 1: [Reliable Transport PRFC Handshake](Lab1PrfcHandshake) |
-| 10/16 - Reliable Delivery Revisited | Slides 07 Layer 4: TCP | DUE: Reliable Transport PRFC Handshake and sample code |
-| | | READ: [Crypto Review 1](Readings#Symmetric-Crypto) |
-| | | PETF: Pick PRFC |
-| | | Lab 1: [Reliable Transport Delivery and Shutdown](Lab1Milestone2) |
-| | | Standardize Reliable Transport Handshake |
+| | | Lab 1: [Reliable Transport Error Free Delivery](Lab1Milestone2) |
+| 10/16 - Network Security Threats | Class Discussion |  |
 | 10/21 - Advanced Firewalls and Network Architecture | Slides: 08 Gateways, Firewalls, and Proxies  | DUE: Reliable Transport Handshake |
 | | | Lab 1: [Reliable Transport PRFC Delivery](Lab1PrfcDelivery)  |
 | 10/23 - Reliable Delivery Revisited | Slides 07 Layer 4: TCP | DUE: Reliable Transport PRFC Delivery and sample code |
