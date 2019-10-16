@@ -30,10 +30,10 @@ As you are creating at least two different types of packets, here is how you cre
         DEFINITION_IDENTIFIER = "poop"
         DEFINITION_VERSION = "1.0"
 
-    class PoopHandshakePacket(PacketType):
+    class PoopHandshakePacket(PoopPacketType):
         # your definition here
 
-    class PoopDataPacket(PacketType):
+    class PoopDataPacket(PoopPacketType):
         # your definition here
 
 
