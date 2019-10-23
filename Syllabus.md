@@ -66,13 +66,9 @@ Moreover, because so many students do not have a significant engineering backgro
 | | | Attacking Level 2: Password Cracking |
 | | | Lab 1: [Reliable Transport Error Free Delivery](Lab1Milestone2) |
 | 10/16 - Network Security Threats | Class Discussion |  |
-| 10/21 - Advanced Firewalls and Network Architecture | Slides: 08 Gateways, Firewalls, and Proxies  | DUE: Reliable Transport Handshake |
-| | | Lab 1: [Reliable Transport PRFC Delivery](Lab1PrfcDelivery)  |
-| 10/23 - Reliable Delivery Revisited | Slides 07 Layer 4: TCP | DUE: Reliable Transport PRFC Delivery and sample code |
-| | | READ: [Crypto Review 1](Readings#Symmetric-Crypto) |
-| | | PETF: Pick PRFC |
-| | | Lab 1: [Reliable Transport Error-correction and Shutdown](Lab1Milestone3) |
-| | | Standardize Reliable Transport Delivery |
+| 10/21 - Advanced Firewalls and Network Architecture | Slides: 06 Border Security  | DUE: Reliable Transport Handshake |
+| | | Lab 1: [Reliable Transport Error-correction and Shutdown](Lab1Milestone3)  |
+| 10/23 - Reliable Delivery Revisited | Slides 07 Layer 4: TCP | |
 | 10/28 - Cryptography 1 | Slides: 09: Hashing and Symmetric Encryption |  |
 | | | READ: [Crypto Review 2](Readings#Asymmetric-Crypto)  |
 | | | Lab 1: [Reliable Transport PRFC Error Correction](Lab1PrfcErrorCorrection)  |
