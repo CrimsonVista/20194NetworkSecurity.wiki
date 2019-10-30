@@ -53,7 +53,7 @@ On the due date, I will post an auto-grader on the SAFE NETWORK that conforms to
 
 The address and port of the autograder will be:
 
-    20194.0.0.19100 and port 19101
+    20194.0.0.19000 and port 19101
 
 The auto-grader will test handshakes in both directions. You will be graded as follows
 
