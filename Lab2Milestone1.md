@@ -35,4 +35,16 @@ This must be done individually. Based on your team's design, each member of the 
 
 The team collectively must create the draft to propose to other teams of the PRFC. Each team still has one PRFC member.
 
-# TODO more
+# Handshake Requirements
+
+At the end of this phase, you should have a secure layer on top of the reliable layer that performs a cryptographic handshake. After the handshake, allow data to be transported unencrypted. Performing the encryption will be done in the next lab.
+
+By the end of the handshake both parties should have the keys necessary for a secure tunnel (confidentiality and data origin authentication). Unlike regular TLS, your protocol should send a certificate in both directions and perform "mutual" authentication. For more info, search about "mTLS" or "mutual TLS".
+
+This is important: you do NOT have to do the full authentication on the certificate at this stage. For now, simply assume that the certificate transmitted is legitimate. In milestone 2, you will validate the certificate.
+
+# Grading
+
+There will be an autograder. More details forthcoming, but it will be similar to previous autograders. This one will check to see that, at the end, it has the necessary keys.
+
+TODO: more details?
