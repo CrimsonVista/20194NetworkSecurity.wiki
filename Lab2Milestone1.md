@@ -47,4 +47,8 @@ This is important: you do NOT have to do the full authentication on the certific
 
 There will be an autograder. More details forthcoming, but it will be similar to previous autograders. This one will check to see that, at the end, it has the necessary keys.
 
-TODO: more details?
+Get the autograder files in the repo, and run the client file as follows
+`python autograder_lab2_client.py 20194.0.0.19000 <team_number> milestone1 submit`
+
+NOTES:
+The autograder is running on the reliable class switch and is on port 19102
