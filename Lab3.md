@@ -18,7 +18,7 @@ As a team, you need to get your escape room up and running over the crap protoco
 
 You also need to play other teams' escape rooms. Please play each escape room a couple of times per day. If this is really boring you can automate it. There needs to be network traffic.
 
-TO ENFORCE THIS, EACH TEAM NEEDS TO LOG ALL CONNECTIONS, PAYMENTS, AND SUCCESSFUL EXITS. This should be very easy; simply modify your escape room to extract the playground address of the other side (`transport.get_extra_info('peer_name')`). Each team will submit a log recording which other teams successfully connected to them and when. You will determine which teams connected to you by playground address. For example, if the address is `20194.3`, you will assume it was team 3 which connected to you.
+TO ENFORCE THIS, EACH TEAM NEEDS TO LOG ALL CONNECTIONS, PAYMENTS, AND SUCCESSFUL EXITS. This should be very easy; simply modify your escape room to extract the playground address of the other side (`transport.get_extra_info('peername')`). Each team will submit a log recording which other teams successfully connected to them and when. You will determine which teams connected to you by playground address. For example, if the address is `20194.3`, you will assume it was team 3 which connected to you.
 
 Your record should be per-day. Something like this:
 
