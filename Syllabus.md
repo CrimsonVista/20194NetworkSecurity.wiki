@@ -106,11 +106,11 @@ Moreover, because so many students do not have a significant engineering backgro
 
 ## Grading and Grading Policies
 
-This is going to be a heavy projects class. 
+This is a project/lab heavy class. All grading is based on the lab work.
 
-Total Points: 1000
+Total Points: 700
 
-* **Lab Work (750)** 
+* **Lab Work (700)** 
 
     * Programming Exercises (150):
         * Escape Room (25)
@@ -119,26 +119,14 @@ Total Points: 1000
         * Escape room with asynchronous user input (25)
         * Basic Web Server and Proxy (25) 
         * Playground Conversion (25)
-    * Reliable Delivery Protocol (250):
+    * Lab 1: Reliable Delivery Protocol (250):
         * Milestone 1: Handshake (75)
         * Milestone 2: Delivery under ideal (no error) conditions (100)
         * Milestone 3: Delivery under error conditions (75)
-    * Secure Delivery Protocol (200):
+    * Lab 2: Secure Delivery Protocol (200):
         * Milestone 1: Authentication and Key agreement (100)
         * Milestone 2: Confidentiality (100)
-    * Company Product (150):
-        * Milestone 1: Contract (25)
-        * Milestone 2: PRFC (25)
-        * Milestone 3: Technical functionality 1 (25)
-        * Milestone 4: Technical functionality 2 (25)
-        * Milestone 5: Technical functionality 3 (25)
-        * Use by others (25)
-* Communications (100)
-    * PRFC Reliable (30)
-    * PRFC Secure (70)
-* Tests (150)
-    * In-class quizzes (100)
-    * [Final exam](FinalExam) (50)
+    * Lab 3: Certificate Chain Verification Scanner (100)
 
 A letter grade will be assigned according to this formula: 
 * 93% and above:  A
